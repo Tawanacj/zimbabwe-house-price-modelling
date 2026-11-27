@@ -1,0 +1,112 @@
+======================================================================
+REVISED ANALYTICAL DATASET VALIDATION REPORT
+======================================================================
+Raw listings: 2402
+Classification records: 2402
+Fully classified records: 2402
+Merged records: 2402
+
+SCOPE DECISIONS
+scope_decision
+include              2030
+include_with_flag     338
+separate_analysis      29
+exclude                 5
+
+FINAL PARTITIONS
+Main analytical candidate: 2363
+Separate analysis: 32
+Excluded: 5
+Duplicate audit only: 2
+Total partitioned: 2402
+
+PROPERTY TYPES IN MAIN CANDIDATE
+property_type_refined
+standalone_house        2021
+townhouse                280
+atypical_residential      49
+incomplete_house          13
+
+PROPERTY TYPES IN SEPARATE ANALYSIS
+property_type_refined
+multi_dwelling_property      18
+apartment_unit                7
+residential_development       5
+mixed_use_property            1
+rural_farm_with_residence     1
+
+DUPLICATE DECISIONS
+listing_id                   duplicate_status duplicate_of                                        decision
+PRCL222882 confirmed_relisting_representative                Retain as representative in separate analysis
+PRCL171411                confirmed_duplicate   PRCL222882                            Duplicate audit only
+ DIP259964  probable_duplicate_representative                 Retain provisionally in analytical candidate
+ TSK248866                 probable_duplicate    DIP259964 Duplicate audit only pending final verification
+
+DUPLICATE REVIEW
+Flagged records: 4
+Duplicate audit records: 2
+
+MISSING VALUES IN MAIN CANDIDATE
+price: 12 (0.51%)
+currency: 12 (0.51%)
+city: 2118 (89.63%)
+bedrooms: 6 (0.25%)
+bathrooms: 257 (10.88%)
+land_size: 2338 (98.94%)
+land_size_unit: 2338 (98.94%)
+floor_size: 306 (12.95%)
+floor_size_unit: 306 (12.95%)
+image_files: 407 (17.22%)
+seller: 12 (0.51%)
+city_original: 2328 (98.52%)
+land_size_original: 2363 (100.00%)
+floor_size_original: 2315 (97.97%)
+city_source: 2308 (97.67%)
+candidate_decision: 2308 (97.67%)
+review_note: 2357 (99.75%)
+review_reason: 309 (13.08%)
+review_note_refined: 2071 (87.64%)
+scope_review_flag: 2071 (87.64%)
+duplicate_group: 2362 (99.96%)
+
+PRICE CHECKS
+Missing prices: 12
+Non-positive prices: 0
+Missing currencies: 12
+
+CURRENCY DISTRIBUTION
+currency
+USD    2351
+NaN      12
+
+IMPORTANT PROPERTY VARIABLES
+city: 2118
+suburb: 0
+bedrooms: 6
+bathrooms: 257
+land_size: 2338
+floor_size: 306
+description: 0
+property_features: 0
+image_urls: 0
+
+VALIDATION RESULTS
+Unique raw listing IDs: PASS
+Unique classification IDs: PASS
+All classifications matched: PASS
+No records lost during merge: PASS
+Partitions reconcile: PASS
+Unique candidate listing IDs: PASS
+No multi-dwelling properties in main candidate: PASS
+Rusape duplicate removed from main candidate: PASS
+Rusape representative retained separately: PASS
+Arlington provisional representative retained: PASS
+Arlington probable duplicate held in audit: PASS
+
+IMPORTANT NOTES
+This is a revised analytical candidate, not yet the final cleaned modelling dataset.
+Townhouses remain eligible for the main analytical dataset.
+Included multi-dwelling properties are held in separate analysis.
+PRCL171411 is retained in the duplicate audit, not counted independently.
+TSK248866 is held in the duplicate audit pending final verification.
+Original raw and classification files have not been modified.

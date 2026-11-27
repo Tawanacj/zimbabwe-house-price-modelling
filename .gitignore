@@ -7,3 +7,15 @@ __pycache__/
 *.pt
 *.pth
 *.h5
+
+# Downloaded listing-photo folders; retain generated charts in images/
+images/*/
+
+# Working backups and temporary files
+**/*backup*
+**/*.bak
+**/*.tmp
+
+# Python caches
+.pytest_cache/
+.mypy_cache/

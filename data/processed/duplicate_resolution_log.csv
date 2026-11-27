@@ -1,0 +1,5 @@
+listing_id,duplicate_group,duplicate_status,duplicate_of,decision,reason
+PRCL222882,PRCL171411_PRCL222882,confirmed_relisting_representative,,Retain as representative in separate analysis,Same underlying Rusape multi-dwelling property as PRCL171411. Newer listing with land size populated.
+PRCL171411,PRCL171411_PRCL222882,confirmed_duplicate,PRCL222882,Duplicate audit only,Same underlying property as PRCL222882. Do not count as an independent property.
+DIP259964,TSK248866_DIP259964,probable_duplicate_representative,,Retain provisionally in analytical candidate,Newer Arlington listing; strong description and location match with TSK248866.
+TSK248866,TSK248866_DIP259964,probable_duplicate,DIP259964,Duplicate audit only pending final verification,"Strong match with DIP259964, but advertised price and property measurements differ."
