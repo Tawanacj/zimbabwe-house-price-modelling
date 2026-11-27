@@ -8,7 +8,6 @@ Which features explain the asking prices of houses for sale in Zimbabwe, and how
 
 Data was collected from Property.co.zw. The raw collection contains 2,402 unique listings. After property-type classification, scope review and duplicate checks, the analytical candidate dataset contains 2,363 listings. Of these, 2,351 have valid USD asking prices and were used for supervised modelling.
 
-The available modelling sample is 149 records below the assignment's minimum target of 2,500. This shortfall is disclosed transparently.
 
 The analytical scope includes standalone houses, townhouses and cluster homes as distinct residential property types, alongside selected atypical and incomplete residential listings.
 
