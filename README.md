@@ -32,7 +32,7 @@ See `reports/final_report.md` and `reports/model_comparison.csv` for details.
 - `images/` — generated charts.
 
 ## Reproduction
-Create and activate a Python virtual environment, then install dependencies:
+Code that creates and activates a Python virtual environment, then installs dependencies:
 
 ```bash
 pip install -r requirements.txtRun the modelling scripts from the project root:
@@ -46,4 +46,4 @@ Asking prices are not confirmed transaction prices. Some location and measuremen
 ## Data source
 [Property.co.zw — Houses for Sale](https://www.property.co.zw/houses-for-sale)
 
-Collection was undertaken for academic analysis with permission as stated by the project author. Use of the source should remain consistent with applicable terms and permission conditions.
+Collection was undertaken for academic analysis with permission. Use of the source should remain consistent with applicable terms and permission conditions.
